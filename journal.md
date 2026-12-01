@@ -7,7 +7,8 @@
 I'm testing out markdown and trying to figure out how I want to format my journal entries. I'm thinking of making myself a template to follow so I can have more structure for writing. It'll help me know where to get started.
 
 List of elements that might be useful to mention in a journal entry:
-> Every week each team will need to deliver/present/discuss actionable items as well as determine next steps (next set of actionable items). Each team will alternate > each week with meeting either Sabine(Instructor) or Mak (TA). 
+
+> Every week each team will need to deliver/present/discuss actionable items as well as determine next steps (next set of actionable items). Each team will alternate > each week with meeting either Sabine(Instructor) or Mak (TA).
 
 > a continuous record of research, decisions, sketches, prototypes, tests, and reflections of ones individual contributions within the team context. This individual > journal will constitute a significant portion of the final grade evaluation.
 
@@ -34,7 +35,7 @@ Here's my personal notes I took afterwards. We decided as a team to take 20 minu
 
 ### In Class Team Brainstorm
 
-As a team, we wrote down (with crayons!) our thoughts about the project. As we shared our own visions, we also drew some mockups to try and explain how we saw the end goal. 
+As a team, we wrote down (with crayons!) our thoughts about the project. As we shared our own visions, we also drew some mockups to try and explain how we saw the end goal.
 
 Together, we made a list of all possible features we could think of. The goal for next week at the client meeting would be to narrow down those features to 3-4 of them, depending on what our client wants to prioritize (looks, scalability, ease of editing, artistic value, educational value...)
 
@@ -45,8 +46,8 @@ We also noted questions we need to ask.
 
 (I did the stuff in orange and some of the pencil stuff.)
 
+Tasks for next week:
 
-Tasks for next week: 
 1. Find images and examples to explain the ideas we discussed in class. (this way, it'll be easier to share the vision with Elizabeth Miller)
 2. Think of other questions to ask
 
@@ -66,25 +67,26 @@ We got to meet Elizabeth Miller! I'm very glad she's passionate about this proje
 
 I was surprised when I heard her mention a museum exposition, I had not thought about using the interactive map in that kind of context. Still, it's an interesting challenge to think about since it changes the conditions a user would be using this map in.
 
-Speaking to Lizreally helped better understand the project but also learn more about her vision and preferred aesthetics (more mature looking, artistic, poetic, minimalism... Not my usual cartoon looks and bright colours). She also placed emphasis on some elements more than others for the focus of the map (like pollution and connection).   
+Speaking to Lizreally helped better understand the project but also learn more about her vision and preferred aesthetics (more mature looking, artistic, poetic, minimalism... Not my usual cartoon looks and bright colours). She also placed emphasis on some elements more than others for the focus of the map (like pollution and connection).
 
 Here are some notes taken during the meeting:
 
 ![First Client Meeting Notes 1](/assets/NotesFirstClientMeeting1.jpg)
 
-
 At the end of the meeting, we also all established goals for this project. I had no idea what kind of goal she meant so I tunnel visioned on the seagulls because that's my favourite part of the project.
 
 Our goals are:
+
 1. Scalable (Liz should be able to add in more information and connections to the map easily without having to go edit code)
 2. Seagulls (this one is mine) Connections and paths between more than one species, showing the islands through another lense than just human.
 3. Learning more about the archipelago (we want to learn while creating this project)
 4. Usable and functional (Tianshun just wants the map to work lollll)
 5. Good user experience for the audience despite it being unfamiliar to us (museum goers)
-   
+
 ![First Client Meeting Notes 2](/assets/NotesFirstClientMeeting2.jpg)
 
 Tasks we've set for next week:
+
 - Create a Figma prototype (each) to share our vision of this project
 - Living Learning Contract
 
@@ -102,7 +104,7 @@ Essentially, I wanted to depict how the connections would appear and how the inf
 
 ### In-class prototype presentation
 
-In class, we looked at each others prototypes and tried to come up with one united vision. We noted down the main points we wanted to keepin our final prototype here: 
+In class, we looked at each others prototypes and tried to come up with one united vision. We noted down the main points we wanted to keepin our final prototype here:
 
 ![Features to keep](/assets/week4Notes.webp)
 
@@ -127,7 +129,6 @@ Here are the resources I used:
 [How to use Canvas in React](https://medium.com/@pdx.lucasm/canvas-with-react-js-32e133c05258)
 [How to draw lines on a canvas](https://www.w3schools.com/graphics/canvas_lines.asp)
 
-
 ![I drew a line](/assets/drewALine.png)
 
 ### Line research: adding icons?
@@ -146,7 +147,7 @@ Jimmy made us a nice list of the required components for the website prototype. 
 
 Jimmy installed Tailwind to our project, which makes it easier(?) to write css. I'm not sure if I like it or not, since I have to google every single effect I want to add, which is slowing down my process, and it also makes the code harder to follow in some ways because I'm used to everything being spelled out in long (like in the css files). It does avoid having to constantly swap tabs between css and html though, so that's good at least.
 
-I did 2 components (the easiest ones). 
+I did 2 components (the easiest ones).
 I worked on the island information and the zoom buttons.
 The buttons don't actually zoom in yet, but there's a bit of scaffolding set up so once we have a better idea of the layout ofour webpage, I can try and figure that out.
 
@@ -154,7 +155,7 @@ The buttons don't actually zoom in yet, but there's a bit of scaffolding set up 
 
 Since Jimmy finished all the components, I tried to put together a simple page by copying the layout from our Figma prototype.
 
-I also worked with javascript a little to make a component appear and disappear. 
+I also worked with javascript a little to make a component appear and disappear.
 
 Note to self: remember to spell your id tags properly
 (I spent 30 minnutes trying to debug when it was a misspelling...)
@@ -186,7 +187,7 @@ Since our meetings are scheduled every 2 weeks, we just ended up meeting with Li
 
 We showed her what we've done so far and got some good feedback.
 
-Most importantly, she wants the visual style to look more united. Currently, we have mutliple different aesthetics that are clashing with each other. There's a cutesy-minimalistic UI thing, pirate look, more digital/classic web interface and colourful artsy watercolour. 
+Most importantly, she wants the visual style to look more united. Currently, we have mutliple different aesthetics that are clashing with each other. There's a cutesy-minimalistic UI thing, pirate look, more digital/classic web interface and colourful artsy watercolour.
 (It's kind of all our individual styles but not coordinated at all). We decided to have Sherwin fix this, as Liz seemed to like his vision the best. He'll be making a figma prototype that will give us the visual direction we need.
 
 I'm thinking something that leans more into the artsy watercolour look but also with hints of the pirate.
@@ -212,11 +213,11 @@ I also checked and made sure the lines are clickable (they are) and set up a fun
 ### Lines Editor
 
 This time I got the built in VSCode AI chat to help because I had no idea how to connect components together.
-It's actually pretty simple now that I look at the code, we can just import a component into another component (I didn't know you could next things, you learn something new everyday I guess). 
+It's actually pretty simple now that I look at the code, we can just import a component into another component (I didn't know you could next things, you learn something new everyday I guess).
 
 The editor's goal is to have Liz be able to add or remove connection lines between islands. Right now, the editor is separate from everything else, so it only serves to visually add lines on the page (and then gets erased when the page is refreshed).
 
-While I did the css for the layout, I think the colours and visual style can change to be better adapted to the Figma prototype Sherwin has made for us. 
+While I did the css for the layout, I think the colours and visual style can change to be better adapted to the Figma prototype Sherwin has made for us.
 
 ![Form to add new lines and multiple lines of arrows on a webpage](/assets/linesEditor.png)
 
@@ -247,7 +248,7 @@ I mostly worked with Sherwin, although Jimmy was there as support too. Tianshun 
 
 ### Website Styling
 
-We started off trying to style the website. 
+We started off trying to style the website.
 
 We thought adding more islands in to make the main map page would be a good way to start but unfortunately the Island component and code is very complicated. I gave up after an hour of messing around, I think this is best left to Tianshun (since he made that part, he would know best how to edit it) or Jimmy (our top programmer).
 
@@ -257,7 +258,7 @@ I moved on to work on the Islands List. Together with Sherwin, we styled it up a
 
 The CSS organization has been a bit frustrating to work with, since we have 3 different files that may or may not be overriding each other. Tailwind is NOT helping the situation, I have to look at multiple places to change one thing, and I always need to look up the tailwind way of css, which slows down the worflow (both me and Sherwin are used to regular CSS). Finally, there's also some inline CSS in the components and HTML that also needs to be reviewed so.... It's taking longer than predicted to style the website.
 
-We then moved on to styling the Preview of the Islands, but we'll have to review that, as Jimmy told us later on that we don't have enough space on the database for 3 images (oops, should have remembered that earlier). 
+We then moved on to styling the Preview of the Islands, but we'll have to review that, as Jimmy told us later on that we don't have enough space on the database for 3 images (oops, should have remembered that earlier).
 
 ![Island Preview website component, styled](/assets/IslandPreview.png)
 
@@ -273,7 +274,7 @@ After considering styling the zoom controls, we decided to move away from coding
 
 We're getting rid of the connection lines editor. It's heavy on the database and seems like more work than necessary. It feels like a useless feature, since this level of control might feel like too much to Liz. I'm not sure editing how the lines curve is that important.
 
-Instead, we'll think of a way to generate the lines automatically (but only in focus view) by dividing up the 270 degrees and just making the lines shoot out from there. 
+Instead, we'll think of a way to generate the lines automatically (but only in focus view) by dividing up the 270 degrees and just making the lines shoot out from there.
 
 We also won't be adding any connection lines to the overall map view (with all the islands) because it causes a lot of issues when we want to add new islands.
 
@@ -281,7 +282,7 @@ As deadlines approach, we're cutting out lots of features to try and hopefully r
 
 ### What's next
 
-I'd like to try and style the zoom controls. Right now they're in slider form, but I want to try and make them into buttons like my original zooms and Sherwin's design. They should be smaller and out  of the way. This would help the Island Preview breather a little better too.
+I'd like to try and style the zoom controls. Right now they're in slider form, but I want to try and make them into buttons like my original zooms and Sherwin's design. They should be smaller and out of the way. This would help the Island Preview breather a little better too.
 
 I'm a bit worried since the looks of the controls are tied with their functionality but hopefully the code will be editable?
 
@@ -297,7 +298,7 @@ Unfortunately, next weekend half our team is doing a game jam so I'm not sure ho
 
 The team has been made aware all our parts look really disjoint. Mak is right, we should most definitely work on that, which is why we're planning on organizing an additional meeting to review our visual style and make sure everyone is on the same page.
 
-Mak also told us we should think about how this will be displayed in a museum setting. 
+Mak also told us we should think about how this will be displayed in a museum setting.
 While our team is kinda overwhelmed just trying to have something functional, it probably would be good to come up with some ideas.
 
 I'm just not sure when we'll have the time to do that...
@@ -306,14 +307,14 @@ And if we do come up with something, we probably won't be able to incorporate it
 
 ### Meeting with Liz (again)
 
-We met again with Liz to let her know where the project is at. 
+We met again with Liz to let her know where the project is at.
 She reallyyy liked the Credits page and its aesthetic, so we'll be trying to emulate that style in the other parts of our website too.
 
 She seems to gravitate more towards mature visuals, with muted colours and fancy serif fonts.
 
 The island placement was a big puzzle for our team. We had no idea how to position islands if they are added afterwards. We suggested a grid, but Liz explained it would be better to have something somewhat geographically accurate (positionally), so that the audience knows where islands are situated in relation to each other.
 
-However, their depiction and size can still remain abstract. It might even be better not to follow real life proportions, since Montreal would take the center spot again (being so big in comparison) and Liz wants to emphasize the importance of all the islands. 
+However, their depiction and size can still remain abstract. It might even be better not to follow real life proportions, since Montreal would take the center spot again (being so big in comparison) and Liz wants to emphasize the importance of all the islands.
 
 So, we'll be trying to place as many islands into the website as we can, so Liz won't have to go and place them herself later down the line.
 
@@ -349,7 +350,7 @@ Gamejam went good btw hehe
 
 I worked a bit with Sherwin since he gave me the assets needed to modify the component according to the figma design.
 
-I copied the nav code to do the links between the different pages(like the credits and intro). I think it looks very nice now! 
+I copied the nav code to do the links between the different pages(like the credits and intro). I think it looks very nice now!
 
 I learnt some new things with css transitions and animations, so that the component could slide up and tuck away if the audience pressed the button.
 
@@ -394,6 +395,99 @@ I used AI to incorporate everything, I did my best to leave comments above almos
 
 ### Next
 
-We have our meeting with Liz on the 25, so she'll be able to give us some feedback. 
+We have our meeting with Liz on the 25, so she'll be able to give us some feedback.
 I think I'll mainly be focusing next week on CSS and maybe some data organization, to make sure everything that needs to go in the database is split up correctly.
 Not sure what Sherwin's progress is like, but if he needs help, I might work on some icons alongside him.
+
+## Week 11
+
+### Rough start
+
+I think it is time I vent a little so forgive my unprofessionalism here.
+
+Remember how hard I tried to get the Leaflet map to work? I also stated multiple times in team meetings that that was what I was going to work on + I sent progress pictures and messages in our discord server to let people know what I'm working on + we share a github...
+
+Well, it seems that effort was fruitless as my other teammates decided to work on features that either override what I worked on or are just plain incompatible.
+
+Which, would not have bothered me as much if they let me know ahead of time. THere's a lack of communication here that is very frustrating because I'm not sure why I lost their trust. Why do they no longer trust my work, and how do I make it better?
+
+It feels like everything I do is redone, and if I'm that useless in the programming department, I'd rather just be told directly so I could focus my efforts on something more productive rather than waste time on something that will inevitably be overriden and erased.
+
+### The Disastrous Client Meeting
+
+Just want to preface that our client is wonderful and the disaster was not her fault.
+
+There has been a very big pivot in the direction of our map.
+We are now going for a realistic map look, and removing all of the watercolour visuals.
+
+While Liz did ask for our opinion on it, I was too emotional to be able to respond maturely, so I kept to myself the whole meeting (yeah, I need to work on that, I know...). She did notice the tension though and was really kind about it, trying to encourage the team and let us know how great our work is.
+
+I disagree with the change, but since it is nearing the end of the semester, an argument would be unhelpful. It is best to just get this project over with.
+
+I also am well aware my abilities and productivity is behind on my other teammates, I take a lot of time to do very little, so my opinion doesn't hold as much weight, since I'm not the one who will be doing most of the work anyways.
+
+Liz gave us some cookies though so that was a nice ending.
+
+### What now
+
+I'm pretty upset our agreed design wasn't followed since it does put a wrench in my plans and schedule but it can't be helped.
+
+We split up tasks again, and Jimmy decided I should work on the information preview for the islands.
+
+I think that will be good for me, since it's pretty separate, and it is one of the last surviving elements from our original figma (so I can still try and use our design to guide me).
+
+We set up a meeting for Sunday, so I can work alongside Jimmy to hopefully get the database connected too.
+
+### The Island Preview Sidebar
+
+This time, I'm working directly in other people's code, so I've enlisted the help of my buddy copilote to help decipher things I don't understand, but also to find what certain variables mean or where some code connects to (there's a lot of files at this point in the project).
+
+For this task, I'm in a Discord call with Jimmy sharing my screen (I need all the help I can get).
+
+I used the inspector to find out what the sidebar was named, and to find the correct file to edit.
+
+I then went through the code, made sections with comments and tried to understand what was going on.
+
+Turns out most of it was svg drawings, so I shoved it in a region block and hid it from view.
+
+That helped a lot since I could now only focus on the database stuff.
+
+With Jimmy's wonderful drawings and some explanations from Copilote (I argue with the AI more than I should), I successfully connected the database to the component.
+
+![Jimmy's sketch explaining variables](/assets/jimmySketch1.png)
+![Jimmy's sketch explaining props](/assets/jimmySketch2.png)
+
+I tried to follow our agreed upon figma design, while mixing in the new style and keeping others code intact.
+
+In the end, I was really proud of what I managed to do!
+
+I tried to incorporate Sherwin's assets in a new way, so they don't go to waste too.
+
+(The watercolour images are not going to be used, they are placeholders right now to actual site pictures of the location).
+
+I filled out some random info into the database for testing.
+
+![Sidebar](/assets/sidebar1.png)
+![Sidebar](/assets/sidebar2.png)
+![Sidebar](/assets/sidebar3.png)
+![Sidebar](/assets/sidebar4.png)
+
+The language thing isn't completely set up yet, since we need a way for the audience to change it, so right now it can be manually changed in the code with a variable.
+
+I made dropdowns for the connections. I put placeholder icons to match our figma. I asked Sherwin if he could make me some nicer ones. I also took care of what happens when Liz chooses to disable some islands or connections (they don't display or show a little error message). I wanted Sherwin to also make me a visual for that, but my other two teammates have a very specific style they want to get to, so they told him not to make anything (no icons either).
+
+I have no idea what they're planning, since they don't really share anything, but I have a feeling they will be changing up my work.
+
+Let it be known I actually tried to do stuff on this project, even if nothing I do ends up in the final result lol.
+
+### Final thoughts
+
+We were suggested to do a minigame using Sherwin's watercolour islands. I said no.
+
+I'm setting boundaries now.
+
+I no longer have the time to spare to work on things that won't be used in the project, so I have decided that from now to the presentation date, I will only be working on asset intergration (specifically Sherwin's drawings and Liz's data/descriptions/images). Anything else I'm not doing. (unless I am asked very very nicely)
+
+No idea how this project will turn out but it's out of my hands now!
+
+I just hope Liz likes it.
