@@ -491,3 +491,96 @@ I no longer have the time to spare to work on things that won't be used in the p
 No idea how this project will turn out but it's out of my hands now!
 
 I just hope Liz likes it.
+
+## Week 12
+
+### Database links
+
+This was done quickly in class, but from Junming's code I took data from the database and restructured it into datastructures he wanted to work with.
+
+Thanks to what I did previously, I was able to re-use some code and save some time.
+I just had to make sure I was naming the new "connection" object correctly with all the parameters, so that when Junming uses it in his code, everything meshes properly.
+
+### I did nothing this week
+
+Ok so, I really did not work on the project anymore than that for this last week. (I did finish my 20 page report for that class I wanted to drop though!)
+
+For this journal entry, I think I'll be going over the entire semester, seeing what I learnt, what I'm proud of and what I can do better next time.
+
+### What I learnt
+
+#### React.js
+
+This was my first time ever using React and the transition was a bit rough for me. I kept trying to do regular javascript and being stumped by React's fancy rules. (states...)
+Since this was a team project, I also couldn't use my regular coding technique of writing a bunch of nonsense until it works, I actually had to try and keep things clean and organized (there may still be some garbage commented out here and there...)
+I think this will be useful for me, as I've failed a job interview for not knowing React before. Maybe if I try applying again I'll pass this time!
+I think what was the most useful with React was the connection dropdown previews (don't look for them on the final, they're not there). From that small part, I was able to understand how components can be re-used and dynamicall change depending on the content of the website. Very cool not having to hardcode every connection and filling the code file with a bunch of copy pasted elements!
+
+#### Tailwind
+
+This was also a new tool. And I am confident in saying I do not like it. While it could be practical in different contexts, it was not for this project. I feel like it was overwhelming to constantly have to look up the Tailwind version of CSS rules, and also fighting overrides coming from all over the place.
+This project could probably have benefitted from a few well-organized common css files, where there would be less struggle trying to find what is overriding what.
+I did make good use of the inspector function on my browser for that though!
+
+#### Database integration!
+
+This was unexpected. In all my previous projects, I always stayed far far away from the database as it was a very scary thing. Thanks to Jimmy's help however, I was able to connect it to React components, and it actually wasn't as complicated as I thought (probably thanks to Jimmy's great set up work). I think with this it has helped me overcome my fear of databases and I can more confidently incorporate them into future projects.
+
+#### Using AI
+
+While I've used AI in programming projects before, this semester has really taught me that sometimes you just need to give up. While I could have tried to continue doing everything manually and reading every line of code, AI can do it faster.
+I found 4 ways to use AI in ways that don't hurt my personal ego as much:
+
+1. Finding things
+   Asking AI to find where some code is, or where certain functions are called is very usesful and saves a lot of time. Since this was such a big project AND I didn't write most of the code present, finding things was much more difficult than on personal projects. AI was able to quickly go through the files and give me exact line numbers of things I was looking for.
+
+2. Explaining code
+   This is helpful when I see new terms or programming expressions I have never seen before. I've really tried going through Stack Overflow for this, but AI is much more agreeable and helpful, I can ask follow up questions and argue with it directly when its being unhelpful.
+
+3. Solving errors
+   This was a big one. Sometimes a simple spelling error can take hours to debug. With AI, I can at least solve the simpler errors. Some logic ones are more difficult for AI to solve, but copilote is pretty skilled.
+
+4. Step by step breakdowns
+   Sometimes, it is hard to know where to start. Especially when there are so many different components that all have to be connected together and functions I'm not sure belong where. With AI, I can ask it to make me a step-by-step breakdown of what should be done first, how components should be integrated with each other and where I should write certain functions. (I used this for my Leaflet map attempt).
+   This works +-, since the project changes a lot week to week, I was not always able to follow every step, but AI isn't my boss so I can disobey it when I need to.
+
+#### The importance of communication
+
+yeah... see what can be done better next time section...
+
+### What I'm proud of
+
+Let's be positive here!
+
+I'm proud of learning database integration because of how much I used to avoid it.
+
+yeah that's about it.
+
+Proud I survived the semester!!!
+
+### What can be done better next time
+
+#### Communication
+
+I think we really should have planned out our project better right at the start. The moment we split up to each do our own thing was when the project started to fall apart.
+
+Nobody had the same vision for this project, and despite our efforts to make things match, it never worked out.
+
+I think we should have spent much longer on ideation and creating clearer mockups. That way, we could have divided the work up more fairly, and we wouldn't have had as many integration issues.
+
+UML diagrams and all the things we learnt in software engineering could also have helped with the project structure. Our files are very messy and some connections are rough. Making a class diagram (even just a sketch) could have helped the team understand how the different components would mesh together, allowing us to work together rather than against each other.
+
+There was also just a lot of overall frustration and anger on my end. I think I should have used class time to get into arguments more. Group discussions usually ended up with everyone nodding and agreeing with me, yet next week they would have done the opposite of what we agreed on. If I had been less shy and started up more arguments, maybe we could have gotten to hear different opinions and we could have found better compromises or solutions.
+
+Outside of class, I think we should also have scheduled some team work meetings. While I did do a lot of cowork with Jimmy, it could have been beneficial to have the others be there too, so we could help each other out and be more aware of what each of us are doing.
+
+Finally, task distributions could have been better.
+
+I think my skillset is not programming, so it may have been nice to have gone for a more artistic and less techy-programmy approach.
+I feel like our team focused very hard on the technical programming side of things, leaving only Sherwin on asset creation. Perhaps we could have come up with a better initial idea that would have better represented the team's skills...
+
+### yep
+
+I think the final website looks beautiful, but I can't say I had anything to do with it. While I did work hard on something this semester, my final contribution to the website has been very little. I did learn new things though, so it wasn't all for nothing!
+
+And of course, I hope Liz loves the website!
